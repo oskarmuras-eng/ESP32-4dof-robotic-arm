@@ -22,20 +22,16 @@ int main() {
 	/* Servos [kg*cm] - Catalog values according to the voltage */
 	const double SERVO_SHOULDER_KGCM = 50.0;
 	const double SERVO_ELBOW_KGCM = 25.0;
-
-
 	
 	double max_angle = M_PI / 2;
-
 	double angle_in_rad;
-	
 	double additive = 10 * M_PI / 180;
+	
 	double shoulder_torque;
+	
 	for (angle_in_rad = 0; angle_in_rad <= max_angle; angle_in_rad += additive) {
 		double deg = angle_in_rad * (180.0 / M_PI);//Sucb calculations give negligible torque errors but we account for them
 		
-		
-
 		double gripper_torque = (M_GRIPPER + M_LOAD) * L_GRIPPER * sin(angle_in_rad) * 100.0;
 		
 		double elbow_torque = (M_FOREARM * (L_FOREARM / 2.0) + M_SERVO_WRIST * L_FOREARM+ (M_GRIPPER + M_LOAD) * L_FOREARM) * sin(angle_in_rad) * 100.0 + gripper_torque;
