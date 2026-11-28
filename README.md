@@ -14,7 +14,7 @@ I'm building a robotic arm to showcase my abilities gained during my studies on 
 - **Language:** C
 - **Framework:** ESP-IDF
 - **CAD:** Autodesk Fusion 360
-- **Actuators:** PWM servos (25-35 kg·cm)
+- **Actuators:** PWM servos (25-60 kg·cm)
 - **Tools:** Git/GitHub, VS Code
 
 ## Project Status
