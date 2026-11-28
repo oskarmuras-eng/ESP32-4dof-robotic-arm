@@ -29,7 +29,7 @@ The calculator source code is in [simulations/moments_calc.c](../simulations/mom
 
 ## Analysis
 
-At 90° sin(θ) = 1, which means that Torque would be the highest in this situation, since this is our worst case scenario and we prepare for such events, safe margin of servo capabilities is taken into consideration to account for rapid changes, inertia force, voltage drops, servos heating up during doing work and rounding errors. 
+At 90° sin(θ) = 1, which means that Torque would be the highest in this situation, since this is our worst case scenario and we prepare for such events, safe margin of servo capabilities is taken into consideration to account for rapid changes, inertia force, voltage drops, servos heating up during doing work and rounding errors. <br>
 Margin is inversely proportional to sin(θ), that is the reason why we take border example of sin(θ) because it is the place where failure is the most possible as margin is the smallest.
 
 ## Decision
