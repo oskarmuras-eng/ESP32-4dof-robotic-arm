@@ -10,10 +10,10 @@
 - Servo masses sit in the joints they drive
 
 ## Method
-
-Torque about a joint = sum of (mass × distance from the joint) of everything
-beyond it, multiplied by sin(θ)
-θ is the angle between the gravity force and the link. 
+M =  Σ m*d*sin(θ)
+M - Torque about a joint 
+Σ m*d*sin(θ) - sum of (mass × distance from the joint) of everything beyond it, multiplied by sin(θ)
+θ - the angle between the gravity force and the link. 
 Result given in kg·cm.
 
 ## Results (θ = 90°)
@@ -29,9 +29,24 @@ The calculator source code is in [simulations/moments_calc.c](../simulations/mom
 
 ## Analysis
 
-(your own words: why is 90° the worst case, and how does the margin change
-with the angle?)
+At 90° sin(θ) = 1, which means that Torque would be the highest in this situation, since this is our worst case scenario and we prepare for such events, safe margin of servo capabilities is taken into consideration to account for rapid changes, inertia force, voltage drops, servos heating up during doing work and rounding errors. 
+Margin is inversely proportional to sin(θ), that is the reason why we take border example of sin(θ) because it is the place where failure is the most possible as margin is the smallest.
 
 ## Decision
 
-(your own words: which servo and why)
+For shoulder joint I chose servo DSSERVO DS5160:
+
+- Operating Voltage: 6.0-8.4 V	at 6.0V torque equals to 58 kg·cm which gives us 2,06× margin,
+- Cost is roughly 125PLN which is in my range and economical approach for the sake of whole project,
+- Stall Current: 4.1A
+
+For elbow joint I chose servo DSSERVO DS3225 25kg:
+
+- Operating Voltage: 4.8-6.8 V	at 6.0 V torque equals to 26 kg·cm which gives us 2,1× margin,
+- Cost is 90PLN such choice enables me to invest in better materials for frame to make the arm sturdier,
+- Stall Current: 2.5A
+
+## Remark (Power Railing)
+
+Both servos share one power rail. Their common voltage range is 6.0-6.8 V (limited by the DS3225 maximum). 
+I chose 6.0-6.5 V to keep a safety margin of 0.3 V below that limit.
