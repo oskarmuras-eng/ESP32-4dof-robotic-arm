@@ -50,3 +50,4 @@ For elbow joint I chose servo DSSERVO DS3225 25kg:
 
 Both servos share one power rail. Their common voltage range is 6.0-6.8 V (limited by the DS3225 maximum). <br>
 I chose 6.0-6.5 V to keep a safety margin of 0.3 V below that limit.<br>
+I decided to use 6.5 V power supply due to voltage drops under load and shoulder servo has minimal value of 6.0 V <br>
