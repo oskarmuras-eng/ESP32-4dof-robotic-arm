@@ -28,4 +28,4 @@ I'm building a robotic arm to showcase my abilities gained during my studies on 
 - [ ] Assembly and testing
 
 ## Helpful Links
-- Moments Calculator for joints, source code is in [simulations/moments_calc.c](../simulations/moments_calc.c).
+- Moments Calculator for joints, source code is in [simulations/moments_calc.c](/simulations/moments_calc.c).
