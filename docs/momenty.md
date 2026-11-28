@@ -10,10 +10,10 @@
 - Servo masses sit in the joints they drive
 
 ## Method
-M =  Σ m*d*sin(θ) \\
-M - Torque about a joint \\
-Σ m*d*sin(θ) - sum of (mass × distance from the joint) of everything beyond it, multiplied by sin(θ) \\
-θ - the angle between the gravity force and the link. \\
+M =  Σ m*d*sin(θ) <br>
+M - Torque about a joint <br>
+Σ m*d*sin(θ) - sum of (mass × distance from the joint) of everything beyond it, multiplied by sin(θ) <br>
+θ - the angle between the gravity force and the link. <br>
 Result given in kg·cm. 
 
 ## Results (θ = 90°)
@@ -48,5 +48,5 @@ For elbow joint I chose servo DSSERVO DS3225 25kg:
 
 ## Remark (Power Railing)
 
-Both servos share one power rail. Their common voltage range is 6.0-6.8 V (limited by the DS3225 maximum). 
-I chose 6.0-6.5 V to keep a safety margin of 0.3 V below that limit.
+Both servos share one power rail. Their common voltage range is 6.0-6.8 V (limited by the DS3225 maximum). <br>
+I chose 6.0-6.5 V to keep a safety margin of 0.3 V below that limit.<br>
