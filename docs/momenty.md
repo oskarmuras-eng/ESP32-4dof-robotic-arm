@@ -10,11 +10,11 @@
 - Servo masses sit in the joints they drive
 
 ## Method
-M =  Σ m*d*sin(θ)
-M - Torque about a joint 
-Σ m*d*sin(θ) - sum of (mass × distance from the joint) of everything beyond it, multiplied by sin(θ)
-θ - the angle between the gravity force and the link. 
-Result given in kg·cm.
+M =  Σ m*d*sin(θ) \\
+M - Torque about a joint \\
+Σ m*d*sin(θ) - sum of (mass × distance from the joint) of everything beyond it, multiplied by sin(θ) \\
+θ - the angle between the gravity force and the link. \\
+Result given in kg·cm. 
 
 ## Results (θ = 90°)
 
