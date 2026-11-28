@@ -25,7 +25,7 @@ Result given in kg·cm.
 
 Minimum shoulder servo for a 1.7× margin: 47.8 kg·cm.
 
-The calculator source code is in [simulator/torque.c](../simulator/torque.c).
+The calculator source code is in [simulations/moments_calc.c](../simulations/moments_calc.c).
 
 ## Analysis
 
