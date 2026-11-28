@@ -4,7 +4,7 @@ I'm building a robotic arm to showcase my abilities gained during my studies on 
 
 ## **Specification**
 4-DOF
-- Reach -> 32cm
+- Reach -> 32cm (to wrist)
 - Payload -> 300g
 - Gripper's weight -> ≤150g
 
