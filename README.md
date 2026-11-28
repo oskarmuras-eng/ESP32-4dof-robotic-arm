@@ -26,3 +26,6 @@ I'm building a robotic arm to showcase my abilities gained during my studies on 
 - [ ] CAD model in Fusion 360
 - [ ] ESP32 firmware
 - [ ] Assembly and testing
+
+## Helpful Links
+- Moments Calculator for joints, source code is in [simulations/moments_calc.c](../simulations/moments_calc.c).
