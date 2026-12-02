@@ -34,20 +34,50 @@ Margin is inversely proportional to sin(θ), that is the reason why we take bord
 
 ## Decision
 
-For shoulder joint I chose servo DSSERVO DS5160:
+### shoulder joint 
+I chose servo DSSERVO DS5160:
 
 - Operating Voltage: 6.0-8.4 V	at 6.0V torque equals to 58 kg·cm which gives us 2,06× margin,
 - Cost is roughly 125PLN which is in my range and economical approach for the sake of whole project,
 - Stall Current: 4.1A
 
-For elbow joint I chose servo DSSERVO DS3225 25kg:
+### elbow joint 
+I chose servo DSSERVO DS3225 25kg:
 
 - Operating Voltage: 4.8-6.8 V	at 6.0 V torque equals to 26 kg·cm which gives us 2,1× margin,
 - Cost is 90PLN such choice enables me to invest in better materials for frame to make the arm sturdier,
 - Stall Current: 2.5A
 
-## Remark (Power Railing)
+### Base joint
+I decided on using same servo as in elbow DSSERVO DS3225 25kg:
+
+- I wanted to use Feetech FB5118M, however it was only available in the US for reasonable price and cost of shipping was so high that I couldn't afford, also on European market prices were to to expensive for my budget (roughly 190PLN compared to 90PLN for chosen one)
+
+
+## Remark 
+
+### Power Railing
 
 Both servos share one power rail. Their common voltage range is 6.0-6.8 V (limited by the DS3225 maximum). <br>
 I chose 6.0-6.5 V to keep a safety margin of 0.3 V below that limit.<br>
 I decided to use 6.5 V power supply due to voltage drops under load and shoulder servo has minimal value of 6.0 V <br>
+
+### Base servo calculations
+
+Base servo has to overcome moment of inertia instead of torque, calculations for finding out which servo should be used 
+τ = I*α
+I - Moment of Inertia, calculated using I = Σ m · r² , m - mass of component , r - distance from Axis of rotation
+α - Angular acceleration
+τ - Torque
+We calculate Angular acceleration for achieving 90°/s over 0,3 s we change 90°/s to radians which is π/2. After that we use formula, <b> α = ω/t<b> , after applying number we achieve acceleration of ≈5,24 rad/s².
+After that we use <b> I = Σ m · r²<b> , for distances (arm 0,085 m, elbow's servo 0,17 m, forearm 0,245 m, wrist's servo 0,32 m, gripper and load 0,40 m) and weights
+
+
+
+
+
+
+
+
+
+
