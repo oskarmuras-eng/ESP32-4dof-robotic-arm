@@ -70,8 +70,8 @@ Base servo has to overcome moment of inertia instead of torque, calculations for
 r - distance from Axis of rotation</b><br>
 <b>α - Angular acceleration</b><br>
 <b>τ - Torque</b><br>
-We calculate Angular acceleration for achieving 90°/s over 0,3 s we change 90°/s to radians which is π/2. After that we use formula, <b> α = ω/t</b> , after applying number we achieve acceleration of ≈5,24 rad/s².
-After that we use <b> I = Σ m · r²</b> , for distances (arm 0,085 m, elbow's servo 0,17 m, forearm 0,245 m, wrist's servo 0,32 m, gripper and load 0,40 m) and weights (arm = 0.30kg, forearm = 0.15, gripper = 0.15, elbow's servo = 0.08, wrist's servo = 0.08, load = 0.30)
+We calculate Angular acceleration for achieving 90°/s over 0,3 s we change 90°/s to radians which is π/2. After that we use formula, <b> α = ω/t</b> , after applying number we achieve acceleration of ≈5,24 rad/s².<br>
+After that we use <b> I = Σ m · r²</b> , for distances (arm 0,085 m, elbow's servo 0,17 m, forearm 0,245 m, wrist's servo 0,32 m, gripper and load 0,40 m)<br> weights (arm = 0.30kg, forearm = 0.15, gripper = 0.15, elbow's servo = 0.08, wrist's servo = 0.08, load = 0.30)
 
 
 
