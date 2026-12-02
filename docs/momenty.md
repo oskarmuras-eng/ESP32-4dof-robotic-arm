@@ -65,15 +65,16 @@ I decided to use 6.5 V power supply due to voltage drops under load and shoulder
 ### Base servo calculations
 
 Base servo has to overcome moment of inertia instead of torque, calculations for finding out which servo should be used:
-<b>τ = I*α</b><br>
+<b>τ = I·α</b><br>
 <b>I - Moment of Inertia, calculated using I = Σ m · r² , m - mass of component, 
 r - distance from Axis of rotation</b><br>
 <b>α - Angular acceleration</b><br>
 <b>τ - Torque</b><br>
 We calculate Angular acceleration for achieving 90°/s over 0,3 s we change 90°/s to radians which is π/2. After that we use formula, <b> α = ω/t</b> , after applying number we achieve acceleration of ≈5,24 rad/s².<br>
-After that we use <b> I = Σ m · r²</b><br> distances (arm 0,085 m, elbow's servo 0,17 m, forearm 0,245 m, wrist's servo 0,32 m, gripper and load 0,40 m)<br> weights (arm = 0.30kg, forearm = 0.15, gripper = 0.15, elbow's servo = 0.08, wrist's servo = 0.08, load = 0.30)
-
-
+After that we use <b> I = Σ m · r²</b><br> <b>distances</b> (arm 0,085 m, elbow's servo 0,17 m, forearm 0,245 m, wrist's servo 0,32 m, gripper and load 0,40 m)<br> <b>weights</b> (arm = 0.30kg, forearm = 0.15, gripper = 0.15, elbow's servo = 0.08, wrist's servo = 0.08, load = 0.30). <br>
+After performing calculations we get I ≈ 0,0971985 kg·m^2<br>
+Using <b>τ = I·α</b> we calculate τ and convert units from N·m to kg·cm (1 kg·cm ≈ 0,098 N·m)<br>
+<b>τ = 5,19714 kg·cm</b>
 
 
 
