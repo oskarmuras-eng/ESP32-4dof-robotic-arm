@@ -71,7 +71,7 @@ r - distance from Axis of rotation</b><br>
 <b>α - Angular acceleration</b><br>
 <b>τ - Torque</b><br>
 We calculate Angular acceleration for achieving 90°/s over 0,3 s we change 90°/s to radians which is π/2. After that we use formula, <b> α = ω/t</b> , after applying number we achieve <b>α ≈5,24 rad/s².</b><br>
-After that we use <b> I = Σ m · r²</b><br> <b>distances</b> (arm 0,085 m, elbow's servo 0,17 m, forearm 0,245 m, wrist's servo 0,32 m, gripper and load 0,40 m)<br> <b>weights</b> (arm = 0.30kg, forearm = 0.15, gripper = 0.15, elbow's servo = 0.08, wrist's servo = 0.08, load = 0.30). <br>
+After that we use <b> I = Σ m · r²</b><br> <b>distances (arm 0,085 m, elbow's servo 0,17 m, forearm 0,245 m, wrist's servo 0,32 m, gripper and load 0,40 m)</b><br> <b>weights</b> (arm = 0.30kg, forearm = 0.15, gripper = 0.15, elbow's servo = 0.08, wrist's servo = 0.08, load = 0.30). </b><br>
 After performing calculations we get <b>I ≈ 0,0971985 kg·m^2</b><br>
 Using <b>τ = I·α</b> we calculate τ and convert units from N·m to kg·cm (1 kg·cm ≈ 0,098 N·m)<br>
 <b>τ = 5,19714 kg·cm</b>
