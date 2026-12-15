@@ -4,7 +4,7 @@
 
 - Worst case: arm fully extended horizontally (90° from vertical)
 - Link lengths: upper arm 17 cm, forearm 15 cm, gripper 8 cm
-- Masses: upper arm 0.30 kg, forearm 0.15 kg, gripper 0.15 kg(including its servo), 
+- Masses: upper arm 0.30 kg, forearm 0.15 kg, gripper 0.15 kg, 
   elbow and wrist servos 0.08 kg each, payload 0.30 kg
 - Gripper and payload act at the tip of the gripper (conservative)
 - Servo masses sit in the joints they drive
