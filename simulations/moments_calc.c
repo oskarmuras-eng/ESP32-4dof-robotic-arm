@@ -14,14 +14,14 @@ int main() {
 	/* Weights [kg] */
 	const double M_UPPER_ARM = 0.30;
 	const double M_FOREARM = 0.15;
-	const double M_GRIPPER = 0.15;  /* with servo */
-	const double M_SERVO_ELBOW = 0.08;  /* sits in elbow's joint */
-	const double M_SERVO_WRIST = 0.08;  /* sits in wrists joint */
+	const double M_GRIPPER = 0.209;  /* with servo */
+	const double M_SERVO_ELBOW = 0.06;  /* sits in elbow's joint */
+	const double M_SERVO_WRIST = 0.06;  /* sits in wrists joint */
 	const double M_LOAD = 0.30;
 
 	/* Servos [kg*cm] - Catalog values according to the voltage */
-	const double SERVO_SHOULDER_KGCM = 50.0;
-	const double SERVO_ELBOW_KGCM = 25.0;
+	const double SERVO_SHOULDER_KGCM = 60.0;
+	const double SERVO_ELBOW_KGCM = 27.0;
 	
 	double max_angle = M_PI / 2;
 	double angle_in_rad;
@@ -30,7 +30,7 @@ int main() {
 	double shoulder_torque;
 	
 	for (angle_in_rad = 0; angle_in_rad <= max_angle; angle_in_rad += additive) {
-		double deg = angle_in_rad * (180.0 / M_PI);//Sucb calculations give negligible torque errors but we account for them
+		double deg = angle_in_rad * (180.0 / M_PI);//Such calculations give negligible torque errors but we account for them
 		
 		double gripper_torque = (M_GRIPPER + M_LOAD) * L_GRIPPER * sin(angle_in_rad) * 100.0;
 		
